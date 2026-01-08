@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.DS_Store
+# Exclude model weights
+pretrained_models/
+# Exclude runtime artifacts
+generated_audio/
+temp_uploads/
+# Exclude test outputs
+*.wav
